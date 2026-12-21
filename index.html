@@ -63,7 +63,9 @@ section{position:relative;z-index:1;padding:6rem 4rem}
 
 /* skills */
 .skill-cat{background:var(--bg);border:1px solid var(--border);border-radius:4px;padding:1.4rem}
-.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.skills-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1.5rem;align-items:stretch}
+.skill-cat{grid-column:span 2}
+.skill-cat:nth-child(n+4){grid-column:span 3}
 .cat-title{font:400 .7rem 'JetBrains Mono',monospace;color:var(--accent);letter-spacing:.15em;text-transform:uppercase;margin-bottom:1rem}
 .tags{display:flex;flex-wrap:wrap;gap:.5rem}
 .skill{font:400 .72rem 'JetBrains Mono',monospace;padding:.35rem .7rem;background:var(--surface2);border:1px solid transparent;border-radius:2px;color:var(--muted);cursor:pointer;transition:.25s}
@@ -160,6 +162,15 @@ footer p{font:400 .7rem 'JetBrains Mono',monospace;color:var(--muted);letter-spa
 ::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--accent);border-radius:3px}
 :focus-visible{outline:2px solid var(--accent2);outline-offset:3px}
 
+@media(max-width:1000px){
+  .skills-grid{grid-template-columns:repeat(2,1fr)}
+  .skill-cat,.skill-cat:nth-child(n+4){grid-column:span 1}
+  .skill-cat:nth-child(5){grid-column:span 2}
+}
+@media(max-width:640px){
+  .skills-grid{grid-template-columns:1fr}
+  .skill-cat:nth-child(5){grid-column:span 1}
+}
 @media(max-width:768px){
   nav{padding:1rem 1.2rem}.nav-links{display:none}
   section{padding:4rem 1.3rem}.hero{padding-top:6rem}.scroll-hint{display:none}
@@ -280,7 +291,6 @@ footer p{font:400 .7rem 'JetBrains Mono',monospace;color:var(--muted);letter-spa
   <div class="certs">
     <div class="cert reveal"><span class="ic">☁️</span><div><b>Google Cloud Certified Associate Cloud Engineer</b><small>September 2023</small></div></div>
     <div class="cert reveal"><span class="ic">🔷</span><div><b>Microsoft Azure Fundamentals AZ-900</b><small>January 2022</small></div></div>
-    <div class="cert reveal"><span class="ic">🏆</span><div><b>3rd Place, IBM SkillsBuild Agentic AI Hackathon</b><small>May 2026</small></div></div>
   </div>
 </section>
 
@@ -387,10 +397,10 @@ const PROJECTS = [
 ];
 
 const SKILLS = {
-  'Programming':['Python','SQL','R','Scala','Java'],
   'GenAI & Conversational AI':['Generative AI','RAG','LLMs','Conversational AI','Dialogflow','NLU','Prompt Engineering','Agentic AI','LangChain','Vector Databases','ChromaDB','Gemini API','IBM watsonx'],
   'ML & Data':['Machine Learning','PyTorch','Scikit-learn','LightGBM','Optuna','MLflow','Pandas','Cost-Sensitive Modeling'],
   'MLOps & Platforms':['MLOps','FastAPI','REST APIs','Docker','Nginx','Apache Airflow','Apache Spark','Apache Iceberg','AWS (EC2, S3, IAM)','Google Cloud Platform','BigQuery','DigitalOcean','Jenkins CI/CD','Git','Streamlit'],
+  'Programming':['Python','SQL','R','Scala','Java'],
   'Monitoring & Tools':['Splunk','Grafana','Redis','Looker Studio','Jira','Oracle']
 };
 /* skills used in production at TCS */
