@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dharshini Venkataramani - AI & ML Engineer</title>
 <meta name="description" content="Dharshini Venkataramani: AI and ML engineer. RAG, conversational AI, GenAI, and MLOps projects, plus 4 years of production NLU at TCS.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dharshini Venkataramani - AI & ML Engineer">
+<meta property="og:description" content="RAG, conversational AI, GenAI, and MLOps projects, plus 4 years of production NLU at TCS.">
+<meta property="og:url" content="https://dharshini-venkataramani.github.io">
+<meta name="twitter:card" content="summary">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -313,7 +318,7 @@ footer p{font:400 .7rem 'JetBrains Mono',monospace;color:var(--muted);letter-spa
 /* ---------- data ---------- */
 const PROJECTS = [
   {id:'askinglis', badge:'GenAI', cats:['genai','mlops'],
-   title:'AskInglis - RAG Tutor Chatbot',
+   title:'Ask Inglis - RAG Tutor Chatbot',
    short:'RAG tutor chatbot for a university client with multi-turn memory, lecture citations, answer translation, and a human-in-the-loop review queue.',
    metric:'41-check backend test script · Docker + nginx on DigitalOcean',
    bullets:[
@@ -340,7 +345,7 @@ const PROJECTS = [
    bullets:[
     'Dual-mode RAG application (LangChain, Chroma): resume-to-job fit scoring and resume critique against a structured hiring rubric.',
     'Evaluated against 8 real job postings (75% matching accuracy).',
-    'Diagnosed and fixed LLM scoring reliability issues through iterative prompt redesign.',
+    'Diagnosed and fixed six LLM scoring reliability issues through iterative prompt redesign.',
     'Extended with a tool-calling agent for autonomous job posting retrieval.'],
    tech:['LangChain','ChromaDB','RAG','Python','Streamlit'],
    link:'https://github.com/Dharshini-Venkataramani'},
@@ -492,8 +497,8 @@ const QA = [
   a:'AI and ML engineering roles, building RAG, conversational AI, and GenAI systems. She is open to relocating across the US.'},
  {q:'What did she build at TCS?', k:['tcs','tata','work','experience','production','dialogflow','nlu'],
   a:'At TCS she worked on a conversational AI platform for a North American retailer: 200+ intents across 6 platforms and 100K+ daily conversations. As part of a team, containment rose from 70% to 90%. She also built a separate GenAI response path in Dialogflow and a Looker Studio dashboard presented to upper management.'},
- {q:'Tell me about AskInglis', k:['askinglis','inglis','rag','tutor','chatbot','client'],
-  a:'AskInglis is a RAG tutor chatbot she built and deployed for a university client: multi-turn memory, lecture citations, answer translation, a human-in-the-loop review queue that routes flagged answers to the professor, and a notes-grounded quiz generator. It runs on Docker and nginx with a 41-check backend test script.'},
+ {q:'Tell me about Ask Inglis', k:['askinglis','inglis','rag','tutor','chatbot','client'],
+  a:'Ask Inglis is a RAG tutor chatbot she built and deployed for a university client: multi-turn memory, lecture citations, answer translation, a human-in-the-loop review queue that routes flagged answers to the professor, and a notes-grounded quiz generator. It runs on Docker and nginx with a 41-check backend test script.'},
  {q:'Toughest problem she debugged?', k:['challenge','hard','tough','debug','problem','failure','redis','load'],
   a:'She load-tested chat in production at about 1,000 users per minute and it broke: the Redis store that holds conversation state was overloaded. She traced it in Splunk, added a MySQL fallback write as an immediate patch, and retested after a Redis upgrade. It was a test, so no customers were affected.'},
  {q:'Strongest ML project?', k:['ml','machine','model','citi','bike','lightgbm','cost'],
